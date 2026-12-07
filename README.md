@@ -2,6 +2,13 @@
 
 Projeto integrado de Instrumentação e Microcontroladores: monitoramento de temperatura e umidade e controle térmico de uma câmara para charutos com RP2040, FreeRTOS e diagnóstico por árvore de decisão.
 
+## Documentação das montagens
+
+- [Imagens das versões V1, V2 e V3](docs/imagens/README.md)
+- [Lista de materiais](docs/lista-de-materiais.md)
+
+Os registros de bancada correspondem à V1 e à V2. O esquema e o layout da V3 documentam uma proposta teórica ainda sem ensaio de bancada.
+
 ## Arquitetura
 
 ```mermaid
