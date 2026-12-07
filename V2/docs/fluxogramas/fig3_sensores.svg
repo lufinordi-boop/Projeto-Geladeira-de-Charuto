@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1170" viewBox="0 0 940 1170" font-family="Arial, 'Liberation Sans', 'DejaVu Sans Condensed', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<style>.s{fill:#fff;stroke:#000;stroke-width:1.6}.l{fill:none;stroke:#000;stroke-width:1.6}text{fill:#000}</style>
+<rect width="940" height="1170" fill="#fff"/>
+<g transform="translate(0,70)">
+<rect x="275.0" y="17.0" width="210" height="46" rx="23.0" class="s"/>
+<text x="380" y="36.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="380" dy="0">Tarefa Sensores</tspan><tspan x="380" dy="16">(núcleo 1 · prioridade 2)</tspan></text>
+<polygon points="232.0,87.0 550.0,87.0 528.0,143.0 210.0,143.0" class="s"/>
+<text x="380" y="119.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Ler ADC (média de 8 leituras)</tspan></text>
+<rect x="210.0" y="180.0" width="340" height="50" class="s"/>
+<text x="380" y="209.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Converter em temperatura (equação Beta)</tspan></text>
+<polygon points="380,255.0 550.0,305 380,355.0 210.0,305" class="s"/>
+<text x="380" y="301.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Leitura válida e</tspan><tspan x="380" dy="16">−40 °C ≤ T ≤ 125 °C?</tspan></text>
+<rect x="65.0" y="393.0" width="170" height="44" class="s"/>
+<text x="150" y="419.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="150" dy="0">NTC válido</tspan></text>
+<rect x="295.0" y="390.0" width="170" height="50" class="s"/>
+<text x="380" y="411.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">NTC inválido</tspan><tspan x="380" dy="16">(T = −99 °C)</tspan></text>
+<polygon points="232.0,477.0 550.0,477.0 528.0,533.0 210.0,533.0" class="s"/>
+<text x="380" y="501.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Ler DHT11 (start de 20 ms</tspan><tspan x="380" dy="16">e 40 bits)</tspan></text>
+<polygon points="380,565.0 530.0,615 380,665.0 230.0,615" class="s"/>
+<text x="380" y="611.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Checksum e faixa</tspan><tspan x="380" dy="16">válidos?</tspan></text>
+<rect x="65.0" y="700.0" width="170" height="50" class="s"/>
+<text x="150" y="721.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="150" dy="0">Atualizar último</tspan><tspan x="150" dy="16">T e UR válidos</tspan></text>
+<rect x="285.0" y="700.0" width="190" height="50" class="s"/>
+<text x="380" y="721.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">DHT11 inválido</tspan><tspan x="380" dy="16">(mantém último valor)</tspan></text>
+<rect x="210.0" y="790.0" width="340" height="50" class="s"/>
+<text x="380" y="819.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Registrar o instante da leitura</tspan></text>
+<rect x="210.0" y="865.0" width="340" height="50" class="s"/>
+<text x="380" y="894.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Publicar na fila (xQueueOverwrite)</tspan></text>
+<rect x="210.0" y="940.0" width="340" height="50" class="s"/>
+<text x="380" y="969.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Aguardar 2 s (vTaskDelayUntil)</tspan></text>
+<polyline points="380,63 380,87" class="l" marker-end="url(#a)"/>
+<polyline points="380,143 380,180" class="l" marker-end="url(#a)"/>
+<polyline points="380,230 380,255" class="l" marker-end="url(#a)"/>
+<polyline points="380,355 380,390" class="l" marker-end="url(#a)"/>
+<text x="402" y="375.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<polyline points="210,305 150,305 150,393" class="l" marker-end="url(#a)"/>
+<text x="190" y="301.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="190" dy="0">Sim</tspan></text>
+<polyline points="380,440 380,477" class="l" marker-end="url(#a)"/>
+<polyline points="150,437 150,505 221,505" class="l" marker-end="url(#a)"/>
+<polyline points="380,533 380,565" class="l" marker-end="url(#a)"/>
+<polyline points="380,665 380,700" class="l" marker-end="url(#a)"/>
+<text x="402" y="685.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<polyline points="230,615 150,615 150,700" class="l" marker-end="url(#a)"/>
+<text x="190" y="611.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="190" dy="0">Sim</tspan></text>
+<polyline points="380,750 380,790" class="l" marker-end="url(#a)"/>
+<polyline points="150,750 150,815 210,815" class="l" marker-end="url(#a)"/>
+<polyline points="380,840 380,865" class="l" marker-end="url(#a)"/>
+<polyline points="380,915 380,940" class="l" marker-end="url(#a)"/>
+<polyline points="210,965 30,965 30,115 221,115" class="l" marker-end="url(#a)"/>
+</g>
+<text x="470.0" y="37.25" text-anchor="middle" font-size="15" font-weight="bold"><tspan x="470.0" dy="0">Figura 3 – Fluxograma da tarefa Sensores</tspan></text>
+<text x="40" y="1104.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Fonte: Elaborado pelos autores (2026).</tspan></text>
+<text x="40" y="1126.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Nota: T = temperatura do NTC; UR = umidade relativa do DHT11. A fila guarda sempre o dado mais recente.</tspan></text>
+</svg>

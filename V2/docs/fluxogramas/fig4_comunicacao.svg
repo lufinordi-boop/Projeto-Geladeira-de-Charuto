@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1165" viewBox="0 0 940 1165" font-family="Arial, 'Liberation Sans', 'DejaVu Sans Condensed', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<style>.s{fill:#fff;stroke:#000;stroke-width:1.6}.l{fill:none;stroke:#000;stroke-width:1.6}text{fill:#000}</style>
+<rect width="940" height="1165" fill="#fff"/>
+<g transform="translate(0,70)">
+<rect x="305.0" y="17.0" width="230" height="46" rx="23.0" class="s"/>
+<text x="420" y="36.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="420" dy="0">Tarefa Comunicação</tspan><tspan x="420" dy="16">(núcleo 0 · prioridade 1)</tspan></text>
+<rect x="250.0" y="90.0" width="340" height="50" class="s"/>
+<text x="420" y="119.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Aguardar 20 ms (vTaskDelayUntil)</tspan></text>
+<polygon points="420,170.0 570.0,220 420,270.0 270.0,220" class="s"/>
+<text x="420" y="216.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Linha de comando</tspan><tspan x="420" dy="16">completa na UART?</tspan></text>
+<polygon points="420,290.0 570.0,340 420,390.0 270.0,340" class="s"/>
+<text x="420" y="336.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Comando válido</tspan><tspan x="420" dy="16">(SET: ou MAN:)?</tspan></text>
+<polygon points="420,415.0 570.0,460 420,505.0 270.0,460" class="s"/>
+<text x="420" y="464.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Comando SET?</tspan></text>
+<rect x="115.0" y="525.0" width="170" height="50" class="s"/>
+<text x="200" y="546.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="200" dy="0">SP = valor (5 a 30 °C)</tspan><tspan x="200" dy="16">modo AUTO</tspan></text>
+<rect x="315.0" y="525.0" width="210" height="50" class="s"/>
+<text x="420" y="546.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">PWM manual = valor</tspan><tspan x="420" dy="16">(0 a 70 %) · modo MANUAL</tspan></text>
+<rect x="250.0" y="615.0" width="340" height="50" class="s"/>
+<text x="420" y="644.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Gravar configuração sob mutex</tspan></text>
+<polygon points="420,725.0 570.0,770 420,815.0 270.0,770" class="s"/>
+<text x="420" y="766.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Passou 1 s desde a</tspan><tspan x="420" dy="16">última telemetria?</tspan></text>
+<polygon points="272.0,852.0 590.0,852.0 568.0,908.0 250.0,908.0" class="s"/>
+<text x="420" y="876.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="420" dy="0">Montar e enviar</tspan><tspan x="420" dy="16">telemetria (UART)</tspan></text>
+<polyline points="420,63 420,90" class="l" marker-end="url(#a)"/>
+<polyline points="420,140 420,170" class="l" marker-end="url(#a)"/>
+<polyline points="420,270 420,290" class="l" marker-end="url(#a)"/>
+<text x="442" y="285.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="442" dy="0">Sim</tspan></text>
+<polyline points="420,390 420,415" class="l" marker-end="url(#a)"/>
+<text x="442" y="406.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="442" dy="0">Sim</tspan></text>
+<polyline points="420,505 420,525" class="l" marker-end="url(#a)"/>
+<text x="442" y="520.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="442" dy="0">Não</tspan></text>
+<polyline points="270,460 200,460 200,525" class="l" marker-end="url(#a)"/>
+<text x="235" y="456.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="235" dy="0">Sim</tspan></text>
+<polyline points="420,575 420,615" class="l" marker-end="url(#a)"/>
+<polyline points="200,575 200,640 250,640" class="l" marker-end="url(#a)"/>
+<polyline points="420,665 420,725" class="l" marker-end="url(#a)"/>
+<polyline points="270,220 70,220" class="l" marker-end="url(#a)"/>
+<text x="235" y="216.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="235" dy="0">Não</tspan></text>
+<polyline points="270,340 70,340" class="l" marker-end="url(#a)"/>
+<text x="235" y="336.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="235" dy="0">Não</tspan></text>
+<polyline points="70,220 70,695 420,695" class="l"/>
+<circle cx="420" cy="695" r="3.2" fill="#000"/>
+<polyline points="420,815 420,852" class="l" marker-end="url(#a)"/>
+<text x="442" y="836.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="442" dy="0">Sim</tspan></text>
+<polyline points="420,908 420,960" class="l"/>
+<polyline points="570,770 720,770 720,960 420,960" class="l"/>
+<text x="605" y="766.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="605" dy="0">Não</tspan></text>
+<circle cx="420" cy="960" r="3.2" fill="#000"/>
+<polyline points="420,960 25,960 25,115 250,115" class="l" marker-end="url(#a)"/>
+</g>
+<text x="470.0" y="37.25" text-anchor="middle" font-size="15" font-weight="bold"><tspan x="470.0" dy="0">Figura 4 – Fluxograma da tarefa Comunicação (UART/Bluetooth)</tspan></text>
+<text x="40" y="1099.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Fonte: Elaborado pelos autores (2026).</tspan></text>
+<text x="40" y="1121.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Nota: SP = setpoint. Comandos fora do formato ou com lixo após o número são descartados.</tspan></text>
+</svg>

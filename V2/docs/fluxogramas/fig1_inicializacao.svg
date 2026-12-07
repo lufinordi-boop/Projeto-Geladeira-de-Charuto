@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1060" viewBox="0 0 940 1060" font-family="Arial, 'Liberation Sans', 'DejaVu Sans Condensed', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<style>.s{fill:#fff;stroke:#000;stroke-width:1.6}.l{fill:none;stroke:#000;stroke-width:1.6}text{fill:#000}</style>
+<rect width="940" height="1060" fill="#fff"/>
+<g transform="translate(0,70)">
+<rect x="295.0" y="20.0" width="170" height="40" rx="20.0" class="s"/>
+<text x="380" y="44.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="380" dy="0">Início (main)</tspan></text>
+<rect x="210.0" y="87.0" width="340" height="56" class="s"/>
+<text x="380" y="111.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Configurar PWM da Peltier (GP20)</tspan><tspan x="380" dy="16">e mantê-la desligada (0 %)</tspan></text>
+<rect x="210.0" y="170.0" width="340" height="50" class="s"/>
+<text x="380" y="199.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Inicializar ADC (GP26) e DHT11 (GP22)</tspan></text>
+<rect x="210.0" y="245.0" width="340" height="50" class="s"/>
+<text x="380" y="274.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Inicializar UART0 (9600 baud, Bluetooth)</tspan></text>
+<rect x="210.0" y="320.0" width="340" height="50" class="s"/>
+<text x="380" y="349.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Criar mutex e fila de sensores</tspan></text>
+<polygon points="380,400.0 530.0,445 380,490.0 230.0,445" class="s"/>
+<text x="380" y="449.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Objetos criados?</tspan></text>
+<rect x="210.0" y="535.0" width="340" height="60" class="s"/>
+<text x="380" y="561.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Criar as tarefas Sensores, Controle</tspan><tspan x="380" dy="16">e Comunicação (núcleo e prioridade)</tspan></text>
+<polygon points="380,630.0 530.0,675 380,720.0 230.0,675" class="s"/>
+<text x="380" y="679.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Tarefas criadas?</tspan></text>
+<rect x="210.0" y="755.0" width="340" height="50" class="s"/>
+<text x="380" y="784.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Iniciar escalonador FreeRTOS</tspan></text>
+<rect x="275.0" y="840.0" width="210" height="40" rx="20.0" class="s"/>
+<text x="380" y="864.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="380" dy="0">Tarefas em execução</tspan></text>
+<polyline points="380,60 380,90" class="l" marker-end="url(#a)"/>
+<polyline points="380,143 380,170" class="l" marker-end="url(#a)"/>
+<polyline points="380,220 380,245" class="l" marker-end="url(#a)"/>
+<polyline points="380,295 380,320" class="l" marker-end="url(#a)"/>
+<polyline points="380,370 380,400" class="l" marker-end="url(#a)"/>
+<polyline points="380,490 380,535" class="l" marker-end="url(#a)"/>
+<polyline points="380,595 380,630" class="l" marker-end="url(#a)"/>
+<polyline points="380,720 380,755" class="l" marker-end="url(#a)"/>
+<polyline points="380,805 380,840" class="l" marker-end="url(#a)"/>
+<text x="402" y="511.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Sim</tspan></text>
+<text x="402" y="741.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Sim</tspan></text>
+<rect x="610.0" y="575.0" width="180" height="50" class="s"/>
+<text x="700" y="596.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="700" dy="0">Desligar a Peltier e</tspan><tspan x="700" dy="16">parar o sistema</tspan></text>
+<rect x="830.0" y="580.0" width="80" height="40" rx="20.0" class="s"/>
+<text x="870" y="604.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="870" dy="0">Fim</tspan></text>
+<polyline points="525,445 700,445 700,575" class="l" marker-end="url(#a)"/>
+<text x="560" y="441.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="560" dy="0">Não</tspan></text>
+<polyline points="525,675 700,675 700,625" class="l" marker-end="url(#a)"/>
+<text x="560" y="671.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="560" dy="0">Não</tspan></text>
+<polyline points="790,600 830,600" class="l" marker-end="url(#a)"/>
+</g>
+<text x="470.0" y="37.25" text-anchor="middle" font-size="15" font-weight="bold"><tspan x="470.0" dy="0">Figura 1 – Fluxograma de inicialização do firmware e criação das tarefas FreeRTOS</tspan></text>
+<text x="40" y="994.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Fonte: Elaborado pelos autores (2026).</tspan></text>
+<text x="40" y="1016.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Nota: falha na criação de qualquer objeto ou tarefa leva o sistema a parada segura, com a Peltier desligada.</tspan></text>
+</svg>

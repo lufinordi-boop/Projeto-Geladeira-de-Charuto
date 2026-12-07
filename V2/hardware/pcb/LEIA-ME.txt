@@ -1,0 +1,29 @@
+PCB FACE UNICA - GELADEIRA DE CHARUTOS (Raspberry Pi Pico)
+Placa 106,7 x 116,8 mm. Trilhas so no lado de baixo (B.Cu); componentes no lado de cima.
+
+ARQUIVOS
+- geladeira_charutos_face_unica.kicad_pcb  -> abrir no KiCad 7/8 (File > Open)
+- pcb_cobre_espelhado_1a1.pdf/.png         -> cobre ESPELHADO, escala 1:1, para transferencia de toner
+- pcb_cobre_visualizacao.png               -> cobre, visto de baixo (como fica a placa)
+- pcb_vista_montagem.png                   -> lado dos componentes, com rotulos
+- pcb_componentes_montados.png/.pdf       -> desenho com os componentes nos lugares (vista de cima)
+- BOM_lista_de_componentes.csv             -> lista de componentes
+
+LIGACOES (conforme os esquematicos enviados)
+- HC-05: RXD<-GP0, TXD->GP1, GND, VCC<-VBUS (5 V do USB)
+- NTC 10k: 3V3 - NTC - no GP26 - resistor 10k - AGND (+100 nF opcional)
+- DHT11: DATA no GP16, pull-up 4k7 ate 3V3, 100 nF 3V3-GND. Conector na ordem GND, NC, DATA, VCC (cima p/ baixo)
+- Potencia: GP15 -> LM358N (ganho 3,2) -> R 1k -> gate do IRFZ34N; Peltier no dreno; 12 V no borne J4
+
+BORNE J4 (4 vias, esquerda p/ direita): 12V+ | PELT+ | PELT- | GND
+- fonte 12 V: fio + no pino 1, fio - no pino 4
+- Peltier: fio vermelho no pino 2, fio preto no pino 3 (pinos 1 e 2 sao o mesmo ponto)
+
+ATENCAO
+1) GP15 x firmware: o esquematico usa GP15 para o PWM; o firmware atual usa GP20. Mudar PELTIER_PWM_PIN para 15 antes de usar esta placa.
+2) Alimentacao do Pico: so por USB (VBUS). Nao ha conversor 12 V -> 5 V na placa.
+3) Trilhas de potencia (12 V, dreno, GND do MOSFET) tem 3,5 mm; com Peltier de 6 A estanhar bem as trilhas. Colocar fusivel na fonte.
+4) Diodo D1 (roda livre, Schottky) nao estava no esquematico; esta na placa como recomendacao. Catodo no 12 V, anodo no PELT-.
+5) Pico, HC-05, DHT11 e LM358 vao em soquete (facil trocar).
+6) Rodar o DRC no KiCad antes de fabricar. A verificacao feita aqui foi propria (folga >= 0,45 mm, nenhuma net aberta), nao foi o DRC do KiCad.
+7) PWM de 20 kHz com LM358 (slew ~0,3 V/us) deforma a onda no gate e esquenta o MOSFET. Reduzir o PWM do firmware para ~1 kHz (ou trocar o LM358 por driver rapido).

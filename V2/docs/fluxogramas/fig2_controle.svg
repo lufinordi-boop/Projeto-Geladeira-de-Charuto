@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1375" viewBox="0 0 940 1375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans Condensed', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<style>.s{fill:#fff;stroke:#000;stroke-width:1.6}.l{fill:none;stroke:#000;stroke-width:1.6}text{fill:#000}</style>
+<rect width="940" height="1375" fill="#fff"/>
+<g transform="translate(0,70)">
+<rect x="275.0" y="17.0" width="210" height="46" rx="23.0" class="s"/>
+<text x="380" y="36.55" text-anchor="middle" font-size="13" font-weight="bold"><tspan x="380" dy="0">Tarefa Controle</tspan><tspan x="380" dy="16">(núcleo 0 · prioridade 3)</tspan></text>
+<rect x="210.0" y="90.0" width="340" height="50" class="s"/>
+<text x="380" y="119.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Aguardar 100 ms (vTaskDelayUntil)</tspan></text>
+<polygon points="232.0,172.0 550.0,172.0 528.0,228.0 210.0,228.0" class="s"/>
+<text x="380" y="196.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Ler sensores (fila) e configuração</tspan><tspan x="380" dy="16">(SP, modo e PWM manual)</tspan></text>
+<rect x="210.0" y="257.0" width="340" height="56" class="s"/>
+<text x="380" y="281.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">T = NTC; se inválido, DHT11</tspan><tspan x="380" dy="16">(dado com até 6 s de idade)</tspan></text>
+<polygon points="380,345.0 550.0,395 380,445.0 210.0,395" class="s"/>
+<text x="380" y="391.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">T indisponível ou</tspan><tspan x="380" dy="16">T ≤ 4 °C?</tspan></text>
+<polygon points="380,475.0 530.0,520 380,565.0 230.0,520" class="s"/>
+<text x="380" y="524.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Modo manual?</tspan></text>
+<polygon points="380,590.0 530.0,640 380,690.0 230.0,640" class="s"/>
+<text x="380" y="636.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Peltier ligada</tspan><tspan x="380" dy="16">e T ≤ SP?</tspan></text>
+<polygon points="380,710.0 560.0,765 380,820.0 200.0,765" class="s"/>
+<text x="380" y="761.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Peltier desligada e</tspan><tspan x="380" dy="16">T ≥ SP + 0,5 °C?</tspan></text>
+<polygon points="380,845.0 530.0,890 380,935.0 230.0,890" class="s"/>
+<text x="380" y="894.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Peltier ligada?</tspan></text>
+<rect x="295.0" y="978.0" width="170" height="44" class="s"/>
+<text x="380" y="1004.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">PWM = 0 %</tspan></text>
+<rect x="65.0" y="978.0" width="170" height="44" class="s"/>
+<text x="150" y="1004.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="150" dy="0">PWM = 70 %</tspan></text>
+<rect x="210.0" y="1065.0" width="340" height="50" class="s"/>
+<text x="380" y="1094.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Aplicar PWM na Peltier (GP20)</tspan></text>
+<rect x="210.0" y="1145.0" width="340" height="50" class="s"/>
+<text x="380" y="1174.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="380" dy="0">Atualizar estado compartilhado (mutex)</tspan></text>
+<rect x="630.0" y="370.0" width="200" height="50" class="s"/>
+<text x="730" y="391.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="730" dy="0">PWM = 0 %</tspan><tspan x="730" dy="16">(proteção ativa)</tspan></text>
+<rect x="630.0" y="495.0" width="200" height="50" class="s"/>
+<text x="730" y="516.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="730" dy="0">PWM = valor manual</tspan><tspan x="730" dy="16">(máx. 70 %)</tspan></text>
+<rect x="630.0" y="615.0" width="200" height="50" class="s"/>
+<text x="730" y="636.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="730" dy="0">Estado da Peltier</tspan><tspan x="730" dy="16">← desligada</tspan></text>
+<rect x="630.0" y="740.0" width="200" height="50" class="s"/>
+<text x="730" y="761.55" text-anchor="middle" font-size="13" font-weight="normal"><tspan x="730" dy="0">Estado da Peltier</tspan><tspan x="730" dy="16">← ligada</tspan></text>
+<polyline points="380,60 380,90" class="l" marker-end="url(#a)"/>
+<polyline points="380,140 380,172" class="l" marker-end="url(#a)"/>
+<polyline points="380,228 380,257" class="l" marker-end="url(#a)"/>
+<polyline points="380,313 380,345" class="l" marker-end="url(#a)"/>
+<polyline points="380,445 380,475" class="l" marker-end="url(#a)"/>
+<polyline points="380,565 380,590" class="l" marker-end="url(#a)"/>
+<polyline points="380,690 380,710" class="l" marker-end="url(#a)"/>
+<polyline points="380,820 380,845" class="l" marker-end="url(#a)"/>
+<polyline points="380,935 380,978" class="l" marker-end="url(#a)"/>
+<polyline points="380,1022 380,1065" class="l" marker-end="url(#a)"/>
+<polyline points="380,1115 380,1145" class="l" marker-end="url(#a)"/>
+<polyline points="150,1022 150,1090 210,1090" class="l" marker-end="url(#a)"/>
+<polyline points="230,890 150,890 150,978" class="l" marker-end="url(#a)"/>
+<polyline points="550,395 630,395" class="l" marker-end="url(#a)"/>
+<text x="580" y="391.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="580" dy="0">Sim</tspan></text>
+<polyline points="530,520 630,520" class="l" marker-end="url(#a)"/>
+<text x="560" y="516.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="560" dy="0">Sim</tspan></text>
+<polyline points="530,640 630,640" class="l" marker-end="url(#a)"/>
+<text x="560" y="636.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="560" dy="0">Sim</tspan></text>
+<polyline points="560,765 630,765" class="l" marker-end="url(#a)"/>
+<text x="590" y="761.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="590" dy="0">Sim</tspan></text>
+<polyline points="830,395 895,395 895,1090 550,1090" class="l" marker-end="url(#a)"/>
+<polyline points="830,520 895,520" class="l"/>
+<circle cx="895" cy="520" r="3.2" fill="#000"/>
+<polyline points="830,640 860,640 860,890 530,890" class="l" marker-end="url(#a)"/>
+<polyline points="730,790 730,890" class="l"/>
+<circle cx="730" cy="890" r="3.2" fill="#000"/>
+<polyline points="210,1170 30,1170 30,115 210,115" class="l" marker-end="url(#a)"/>
+<text x="402" y="465.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<text x="402" y="585.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<text x="402" y="710.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<text x="402" y="840.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<text x="402" y="955.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="402" dy="0">Não</tspan></text>
+<text x="190" y="886.2" text-anchor="middle" font-size="12" font-weight="bold"><tspan x="190" dy="0">Sim</tspan></text>
+</g>
+<text x="470.0" y="37.25" text-anchor="middle" font-size="15" font-weight="bold"><tspan x="470.0" dy="0">Figura 2 – Fluxograma da tarefa Controle (liga/desliga da Peltier)</tspan></text>
+<text x="40" y="1309.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Fonte: Elaborado pelos autores (2026).</tspan></text>
+<text x="40" y="1331.2" text-anchor="start" font-size="12" font-weight="normal"><tspan x="40" dy="0">Nota: T = temperatura de controle; SP = setpoint; histerese de 0,5 °C; PWM limitado a 70 % da capacidade.</tspan></text>
+</svg>

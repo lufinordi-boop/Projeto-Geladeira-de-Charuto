@@ -2,6 +2,10 @@
 
 Projeto integrado de Instrumentação e Microcontroladores: monitoramento de temperatura e umidade e controle térmico de uma câmara para charutos com RP2040, FreeRTOS e diagnóstico por árvore de decisão.
 
+## Arquivos da V2
+
+O [projeto V2](V2/) reúne firmware, painel supervisório, PCB e fluxogramas. Para obter também o FreeRTOS, clone com `git clone --recurse-submodules https://github.com/lufinordi-boop/Projeto-Geladeira-de-Charuto.git`.
+
 ## Documentação das montagens
 
 - [Imagens das versões V1, V2 e V3](docs/imagens/README.md)

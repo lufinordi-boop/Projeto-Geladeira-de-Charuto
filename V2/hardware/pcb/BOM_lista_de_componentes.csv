@@ -1,0 +1,20 @@
+﻿Ref;Valor;Footprint;Funcao;Qtd
+U1;Raspberry Pi Pico (RP2040);Pico_Socket_2x20_P2.54mm_W17.78mm;Pico em 2 conectores femea 1x20;1
+J1;HC-05;PinSocket_1x04_P2.54mm;Conector femea 1x4: RXD TXD GND VCC;1
+J2;NTC 10k;TerminalBlock_P5.08mm_1x02;Borne 2 vias: 3V3 / NTC;1
+R1;10k;R_Axial_P7.62mm;Divisor do NTC (resistor fixo);1
+C1;100nF;C_Disc_P5.08mm;Filtro do ADC (opcional);1
+J3;DHT11;PinSocket_1x04_P2.54mm;Conector femea 1x4: GND NC DATA VCC (de cima p/ baixo);1
+R2;4k7;R_Axial_P7.62mm;Pull-up do DHT11;1
+C2;100nF;C_Disc_P5.08mm;Desacoplamento do DHT11;1
+U2;LM358N;DIP-8_W7.62mm_Socket;Amp. op. (ganho 3,2) - usar soquete DIP-8;1
+R5;10k;R_Axial_P7.62mm;Pull-down da entrada GP15;1
+R3;22k;R_Axial_P7.62mm;Realimentacao do LM358;1
+R4;10k;R_Axial_P7.62mm;Inversor para GND (LM358);1
+C3;100nF;C_Disc_P5.08mm;Desacoplamento do LM358 (pino 8 e GND);1
+R6;1k;R_Axial_P7.62mm;Resistor de gate;1
+R7;100k;R_Axial_P7.62mm;Pull-down do gate;1
+Q1;IRFZ34N;TO-220-3_Vertical;MOSFET de potencia (G D S);1
+J4;12V / PELTIER;TerminalBlock_P5.08mm_1x04;Borne 4 vias: 12V+ | PELT+ | PELT- | GND;1
+D1;1N5822 / SB560;D_DO-201AD_P12.70mm;Diodo de roda livre (recomendado);1
+MH1-MH4;M3;furo 3,2 mm;Furos de fixacao;4
